@@ -5,6 +5,8 @@ import { COLORS, FONT, TYPE } from './theme';
 
 interface Props {
   estado: Estado;
+  /** Si va dentro de otro contenedor (p.ej. GlassPanel), quita su propio borde. */
+  embedded?: boolean;
 }
 
 /**
@@ -12,9 +14,9 @@ interface Props {
  * superpone sobre la escena del motor gráfico. Color cian (lectura del mundo);
  * una barra en estado crítico (< 20%) se pinta en rojo + etiqueta "!".
  */
-export function BarrasPersonaje({ estado }: Props) {
+export function BarrasPersonaje({ estado, embedded = false }: Props) {
   return (
-    <View style={styles.panel}>
+    <View style={[styles.panel, embedded && styles.embedded]}>
       <Text style={styles.titulo}>:: ESTADO ::</Text>
       {BARRAS.map((barra) => {
         const valor = estado[barra.id];
@@ -53,6 +55,11 @@ const styles = StyleSheet.create({
     paddingHorizontal: 12,
     paddingVertical: 10,
     gap: 8,
+  },
+  embedded: {
+    borderWidth: 0,
+    paddingHorizontal: 0,
+    paddingVertical: 0,
   },
   titulo: {
     fontFamily: FONT,
