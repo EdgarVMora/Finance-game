@@ -131,6 +131,25 @@ pnpm store prune                                    # objetos huérfanos del sto
 
 ---
 
+### Error 5: estilos de `Pressable` no se aplican (botón "invisible")
+
+**Síntoma:** un `Pressable` con `style={({ pressed }) => [...]}` (forma **función**)
+no pintaba ni fondo ni borde; solo el texto interno tomaba estilo. Un botón
+primario (texto negro sobre fondo cian) quedaba invisible sobre el negro.
+
+**Causa raíz:** con NativeWind activo vía `jsxImportSource` (todo el JSX pasa por
+su runtime), la forma **función** del prop `style` no se propaga al View del
+`Pressable`. Los estilos de `<Text>` (array de objetos) sí se aplican; por eso
+el síntoma era confuso.
+
+**Fix:** pasar `style` como **array/objeto plano**, no función. Para el estado
+"pressed" usar `useState` + `onPressIn`/`onPressOut`. Ver `src/ui/TerminalButton.tsx`.
+
+**Cómo evitarlo:** con NativeWind, evita la forma función de `style` en
+componentes RN; usa array plano (y `className` o estado para variaciones).
+
+---
+
 ## 3. Expo Go vs Development Build
 
 ### Expo Go (lo que NO estamos usando)
