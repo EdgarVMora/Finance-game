@@ -277,8 +277,7 @@ npx expo run:ios
 
 ## 8. Decisiones pendientes / TODOs del setup
 
-- [ ] Limpiar `components/`, `hooks/`, `constants/` del template starter si decides no usarlos (solo `_layout.tsx` usa `@/hooks/use-color-scheme`).
-- [ ] Decidir si quieres un alias `@src/*` → `./src/*` en `tsconfig.json` para imports más limpios.
-- [ ] Eliminar `scripts/reset-project.js` si ya no lo necesitas.
+- [x] Limpiar template starter: eliminados `components/`, `constants/`, `hooks/use-theme-color.ts`, `scripts/reset-project.js`, logos de React en `assets/`, README genérico y script `reset-project`. Solo se conservó `hooks/use-color-scheme.ts` (+ `.web.ts`) que usa `_layout.tsx`.
+- [ ] Decidir si quieres un alias `@src/*` → `./src/*` en `tsconfig.json` para imports más limpios (hoy `@/*` → `./*` ya cubre `@/src/...`).
 - [ ] Agregar `react-native-webview` cuando arranques con la novela (requiere `expo run:ios` después).
 - [ ] Agregar `expo-sqlite` cuando arranques con persistencia (requiere `expo run:ios` después).

@@ -1,0 +1,178 @@
+[
+  {
+    "categoria": "transporte",
+    "concepto": "Metro / transporte masivo (un viaje)",
+    "monto_min": null,
+    "monto_tipico": 5.0,
+    "monto_max": null,
+    "unidad": "viaje",
+    "ciudad": "capital",
+    "fuente": "Tarifa pública 2026",
+    "notas": "Tarifa subsidiada"
+  },
+  {
+    "categoria": "transporte",
+    "concepto": "Autobús rápido / BRT (un viaje)",
+    "monto_min": null,
+    "monto_tipico": 6.0,
+    "monto_max": null,
+    "unidad": "viaje",
+    "ciudad": "capital",
+    "fuente": "Tarifa pública 2026",
+    "notas": null
+  },
+  {
+    "categoria": "transporte",
+    "concepto": "Transporte al aeropuerto",
+    "monto_min": null,
+    "monto_tipico": 30.0,
+    "monto_max": null,
+    "unidad": "viaje",
+    "ciudad": "capital",
+    "fuente": "Tarifa pública 2026",
+    "notas": null
+  },
+  {
+    "categoria": "transporte",
+    "concepto": "Taxi (banderazo inicial)",
+    "monto_min": null,
+    "monto_tipico": 8.74,
+    "monto_max": null,
+    "unidad": "viaje",
+    "ciudad": "capital",
+    "fuente": "Tarifas oficiales 2026",
+    "notas": "Más cargo por distancia/tiempo"
+  },
+  {
+    "categoria": "salud",
+    "concepto": "Consulta general (farmacia, L-S)",
+    "monto_min": 50.0,
+    "monto_tipico": 60.0,
+    "monto_max": 70.0,
+    "unidad": "uso",
+    "ciudad": "capital",
+    "fuente": "Farmacias Similares 2024-2025",
+    "notas": "Zona centro ~60; norte ~80"
+  },
+  {
+    "categoria": "salud",
+    "concepto": "Consulta general (domingo/nocturna)",
+    "monto_min": 80.0,
+    "monto_tipico": 85.0,
+    "monto_max": 90.0,
+    "unidad": "uso",
+    "ciudad": "capital",
+    "fuente": "Farmacias Similares 2023-2025",
+    "notas": null
+  },
+  {
+    "categoria": "salud",
+    "concepto": "Consulta de especialidad (farmacia)",
+    "monto_min": 150.0,
+    "monto_tipico": 200.0,
+    "monto_max": 300.0,
+    "unidad": "uso",
+    "ciudad": "capital",
+    "fuente": "Farmacias Similares 2024-2025",
+    "notas": null
+  },
+  {
+    "categoria": "salud",
+    "concepto": "Consulta de especialidad (privada)",
+    "monto_min": 800.0,
+    "monto_tipico": 1000.0,
+    "monto_max": 1500.0,
+    "unidad": "uso",
+    "ciudad": "capital",
+    "fuente": "Estimado sector privado",
+    "notas": "VALIDAR por especialidad y zona"
+  },
+  {
+    "categoria": "renta",
+    "concepto": "Cuarto/depto foráneo (estudiante)",
+    "monto_min": null,
+    "monto_tipico": 2000.0,
+    "monto_max": null,
+    "unidad": "mes",
+    "ciudad": "capital",
+    "fuente": "Documento de diseño",
+    "notas": "PLACEHOLDER: validar por zona"
+  },
+  {
+    "categoria": "renta",
+    "concepto": "Depósito inicial (= 1 mes)",
+    "monto_min": null,
+    "monto_tipico": 2000.0,
+    "monto_max": null,
+    "unidad": "evento",
+    "ciudad": "capital",
+    "fuente": "Documento de diseño",
+    "notas": "Se cobra una sola vez al inicio"
+  },
+  {
+    "categoria": "comida",
+    "concepto": "Alimentación mensual (foráneo)",
+    "monto_min": null,
+    "monto_tipico": 2000.0,
+    "monto_max": null,
+    "unidad": "mes",
+    "ciudad": "capital",
+    "fuente": "Documento de diseño",
+    "notas": "PLACEHOLDER: validar"
+  },
+  {
+    "categoria": "comida",
+    "concepto": "Comida corrida (una)",
+    "monto_min": null,
+    "monto_tipico": 80.0,
+    "monto_max": null,
+    "unidad": "uso",
+    "ciudad": "capital",
+    "fuente": "Estimado 2025",
+    "notas": "VALIDAR rango 60-100 según zona"
+  },
+  {
+    "categoria": "servicios",
+    "concepto": "Luz (prorrateo mensual)",
+    "monto_min": 200.0,
+    "monto_tipico": 350.0,
+    "monto_max": 600.0,
+    "unidad": "mes",
+    "ciudad": "capital",
+    "fuente": "Estimado",
+    "notas": "VALIDAR por consumo"
+  },
+  {
+    "categoria": "servicios",
+    "concepto": "Internet hogar",
+    "monto_min": 300.0,
+    "monto_tipico": 400.0,
+    "monto_max": 600.0,
+    "unidad": "mes",
+    "ciudad": "capital",
+    "fuente": "Estimado",
+    "notas": null
+  },
+  {
+    "categoria": "servicios",
+    "concepto": "Plan celular/datos",
+    "monto_min": 150.0,
+    "monto_tipico": 250.0,
+    "monto_max": 400.0,
+    "unidad": "mes",
+    "ciudad": "capital",
+    "fuente": "Estimado",
+    "notas": null
+  },
+  {
+    "categoria": "servicios",
+    "concepto": "Gas LP",
+    "monto_min": 200.0,
+    "monto_tipico": 350.0,
+    "monto_max": 500.0,
+    "unidad": "mes",
+    "ciudad": "capital",
+    "fuente": "Estimado",
+    "notas": null
+  }
+]
