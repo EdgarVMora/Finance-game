@@ -27,8 +27,16 @@ export default function Menu() {
             color="cyan"
             onPress={() => router.push('/onboarding')}
           />
-          <TerminalButton label="[ AJUSTES ]" color="cyan" />
-          <TerminalButton label="[ ACERCA DE ]" color="cyan" />
+          <TerminalButton
+            label="[ AJUSTES ]"
+            color="cyan"
+            onPress={() => router.push('/ajustes')}
+          />
+          <TerminalButton
+            label="[ ACERCA DE ]"
+            color="cyan"
+            onPress={() => router.push('/acerca')}
+          />
         </View>
       </View>
     </SafeAreaView>
